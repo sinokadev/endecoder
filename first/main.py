@@ -180,7 +180,7 @@ def decode(hex_str: str) -> bytes:
 
 
 if __name__ == "__main__":
-    msg = "가나다라마바asrtasrtarsybd387529875".encode("utf-8")
+    msg = "".encode("utf-8")
     cipher_hex = encode(msg, dummy_ratio=0.7, seed=48)
 
     output_path = "encoded.txt"
